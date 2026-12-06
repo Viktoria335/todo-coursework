@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "todo-pkg"
+version = "0.0.1"
+description = "Управление задачами (to-do list): CLI-утилита с JSON-хранилищем, приоритетами и иерархией задач."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Student Developer", email = "student@example.com" },
+]
+keywords = ["todo", "task", "cli", "coursework", "argparse", "json"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Scheduling",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/<username>/todo-coursework"
+Repository = "https://github.com/<username>/todo-coursework"
+Issues = "https://github.com/<username>/todo-coursework/issues"
+Documentation = "https://github.com/<username>/todo-coursework/blob/main/DOCS.md"
+
+[project.scripts]
+todo-pkg = "todo_pkg.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["todo_pkg*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
