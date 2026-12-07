@@ -43,11 +43,7 @@ Documentation = "https://github.com/<username>/todo-coursework/blob/main/DOCS.md
 [project.scripts]
 todo-pkg = "todo_pkg.cli:main"
 
-[tool.setuptools]
-package-dir = { "" = "src" }
-
 [tool.setuptools.packages.find]
-where = ["src"]
 include = ["todo_pkg*"]
 
 [tool.pytest.ini_options]
